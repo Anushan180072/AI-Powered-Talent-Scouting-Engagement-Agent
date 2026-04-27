@@ -110,7 +110,7 @@ talent_scout/
 
 ### Prerequisites
 
-- Python 3.11 or 3.12
+- Python >=3.11
 - A Google Gemini API key — get one free at [https://aistudio.google.com/apikey](https://aistudio.google.com/apikey)
 
 ---
@@ -119,7 +119,7 @@ talent_scout/
 
 ```bash
 # If you have git
-git clone <your-repo-url>
+git clone https://github.com/Anushan180072/AI-Powered-Talent-Scouting-Engagement-Agent.git
 cd talent_scout
 
 # Or just copy all files into a folder called talent_scout
@@ -486,6 +486,6 @@ Check that your API key is valid and that `gemini-3-flash-preview` is available 
 | Real candidate database | `candidate_store.py` | Replace SQLite with PostgreSQL using `asyncpg` or SQLAlchemy async. The `get_all_candidates()` interface stays the same. |
 | Rate limit concurrent outreach | `pipeline.py` | Wrap `run_outreach` calls with `asyncio.Semaphore(N)` to stay within Gemini per-minute token limits. |
 | Move API key out of request body | `models.py` + `main.py` | Accept the key from an `Authorization: Bearer` header or environment variable instead of the JSON body. |
-| Real recruiter outreach | `outreach_agent.py` | Replace the simulated Gemini reply with an actual LinkedIn or email send + webhook listener for real replies. |
+| Real recruiter outreach | `outreach_agent.py` | Replace the simulated Gemini reply with an actual LinkedIn or email or call or message send + webhook listener for real replies. |
 | Persistent run history | `main.py` | Write each `ScoutResponse` to a `runs` table in the database after the pipeline completes. |
 | Semantic skill matching | `match_engine.py` | Add `sentence-transformers` cosine similarity on top of the current substring match for better coverage of synonyms (e.g. `JS` → `javascript`). |
