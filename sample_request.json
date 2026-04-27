@@ -1,0 +1,5 @@
+{
+  "job_description": "We are looking for a Senior Full Stack Engineer to join our product team in Bangalore.\n\nRequirements:\n- 5+ years of experience in full-stack development\n- Strong proficiency in React, TypeScript, and Node.js\n- Experience with PostgreSQL, AWS, and GraphQL\n- Familiarity with Docker and CI/CD pipelines\n- Good understanding of system design and scalable architecture\n\nNice to have:\n- Experience with Redis or Kafka\n- Background in fintech or e-commerce products\n\nRole: You will own features end-to-end, from UI to database, and collaborate with PMs and designers.\nLocation: Bangalore (remote-friendly)\nSalary: 25-35 LPA",
+  "top_n_for_outreach": 5,
+  "gemini_api_key": "YOUR_GEMINI_API_KEY_HERE"
+}

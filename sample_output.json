@@ -1,0 +1,327 @@
+{
+  "parsed_jd": {
+    "role_title": "Senior Full Stack Engineer",
+    "required_skills": [
+      "react",
+      "node.js",
+      "typescript",
+      "postgresql",
+      "aws"
+    ],
+    "nice_to_have_skills": [
+      "graphql",
+      "docker",
+      "redis"
+    ],
+    "min_experience_years": 4,
+    "max_experience_years": 8,
+    "location": "Bangalore",
+    "remote_ok": true,
+    "role_type": "fullstack",
+    "salary_min_lpa": 25.0,
+    "salary_max_lpa": 35.0,
+    "key_responsibilities": [
+      "Own features end-to-end",
+      "Collaborate with PMs and designers"
+    ],
+    "company_context": "Product team in Bangalore, remote-friendly"
+  },
+  "total_candidates_screened": 12,
+  "processing_notes": [
+    "7 candidates below top-5 match threshold \u2013 not contacted to save API cost."
+  ],
+  "shortlist": [
+    {
+      "rank": 1,
+      "candidate_id": "c001",
+      "name": "Priya Sharma",
+      "current_title": "Senior Full Stack Engineer",
+      "current_company": "Flipkart",
+      "location": "Bangalore",
+      "years_of_experience": 6,
+      "skills": [
+        "react",
+        "node.js",
+        "typescript",
+        "postgresql",
+        "aws",
+        "graphql",
+        "docker",
+        "redis"
+      ],
+      "notice_weeks": 4,
+      "expected_ctc_lpa": 28.0,
+      "open_to_remote": true,
+      "match_score": 100.0,
+      "interest_score": 90.0,
+      "combined_rank_score": 96.0,
+      "match_breakdown": {
+        "skills_score": 100.0,
+        "experience_score": 100.0,
+        "role_alignment_score": 100.0,
+        "location_score": 100.0,
+        "weighted_total": 100.0,
+        "matched_required_skills": [
+          "react",
+          "node.js",
+          "typescript",
+          "postgresql",
+          "aws"
+        ],
+        "missing_required_skills": [],
+        "nice_to_have_matched": [
+          "graphql",
+          "docker",
+          "redis"
+        ]
+      },
+      "interest_breakdown": {
+        "tone_score": 100.0,
+        "interest_level_score": 90.0,
+        "notice_period_score": 80.0,
+        "availability_score": 80.0,
+        "weighted_total": 90.0
+      },
+      "outreach": {
+        "recruiter_message": "Hi Priya! We have an exciting Senior Full Stack Engineer role. The stack includes react, node.js, typescript. Given your experience at Flipkart, this could be a great fit. Would you be open to a quick chat?",
+        "candidate_reply": "Hey! This sounds really exciting - the stack is right up my alley. I've been working with React and Node.js at scale at Flipkart. Would love to chat, I'm available next week!",
+        "interest_level": 9,
+        "response_tone": "enthusiastic",
+        "availability": "1month"
+      },
+      "recruiter_summary": "Matches 5/5 required skills (react, node.js, typescript); enthusiastic response, available in ~1 month."
+    },
+    {
+      "rank": 2,
+      "candidate_id": "c008",
+      "name": "Rohan Joshi",
+      "current_title": "Senior React Developer",
+      "current_company": "Paytm",
+      "location": "Delhi",
+      "years_of_experience": 6,
+      "skills": [
+        "react",
+        "redux",
+        "typescript",
+        "node.js",
+        "aws",
+        "graphql",
+        "webpack",
+        "jest"
+      ],
+      "notice_weeks": 6,
+      "expected_ctc_lpa": 30.0,
+      "open_to_remote": true,
+      "match_score": 88.3,
+      "interest_score": 63.0,
+      "combined_rank_score": 78.2,
+      "match_breakdown": {
+        "skills_score": 70.7,
+        "experience_score": 100.0,
+        "role_alignment_score": 100.0,
+        "location_score": 100.0,
+        "weighted_total": 88.3,
+        "matched_required_skills": [
+          "react",
+          "node.js",
+          "typescript",
+          "aws"
+        ],
+        "missing_required_skills": [
+          "postgresql"
+        ],
+        "nice_to_have_matched": [
+          "graphql"
+        ]
+      },
+      "interest_breakdown": {
+        "tone_score": 60.0,
+        "interest_level_score": 70.0,
+        "notice_period_score": 60.0,
+        "availability_score": 60.0,
+        "weighted_total": 63.0
+      },
+      "outreach": {
+        "recruiter_message": "Hi Rohan! We have an exciting Senior Full Stack Engineer role. The stack includes react, node.js, typescript. Given your experience at Paytm, this could be a great fit. Would you be open to a quick chat?",
+        "candidate_reply": "Thanks for reaching out. The role looks interesting - I've led similar work at Paytm. Happy to have a conversation, though I should mention my notice period is 6 weeks.",
+        "interest_level": 7,
+        "response_tone": "neutral",
+        "availability": "2month"
+      },
+      "recruiter_summary": "Matches 4/5 required skills (react, node.js, typescript); neutral response, available in ~2 months. Gaps: postgresql."
+    },
+    {
+      "rank": 3,
+      "candidate_id": "c005",
+      "name": "Sneha Patil",
+      "current_title": "Frontend Engineer",
+      "current_company": "Razorpay",
+      "location": "Bangalore",
+      "years_of_experience": 3,
+      "skills": [
+        "react",
+        "typescript",
+        "next.js",
+        "tailwindcss",
+        "graphql",
+        "cypress",
+        "webpack"
+      ],
+      "notice_weeks": 4,
+      "expected_ctc_lpa": 18.0,
+      "open_to_remote": true,
+      "match_score": 69.5,
+      "interest_score": 90.0,
+      "combined_rank_score": 77.7,
+      "match_breakdown": {
+        "skills_score": 38.7,
+        "experience_score": 80.0,
+        "role_alignment_score": 100.0,
+        "location_score": 100.0,
+        "weighted_total": 69.5,
+        "matched_required_skills": [
+          "react",
+          "typescript"
+        ],
+        "missing_required_skills": [
+          "node.js",
+          "postgresql",
+          "aws"
+        ],
+        "nice_to_have_matched": [
+          "graphql"
+        ]
+      },
+      "interest_breakdown": {
+        "tone_score": 100.0,
+        "interest_level_score": 80.0,
+        "notice_period_score": 80.0,
+        "availability_score": 100.0,
+        "weighted_total": 90.0
+      },
+      "outreach": {
+        "recruiter_message": "Hi Sneha! We have an exciting Senior Full Stack Engineer role. The stack includes react, node.js, typescript. Given your experience at Razorpay, this could be a great fit. Would you be open to a quick chat?",
+        "candidate_reply": "Oh yes, definitely interested! I've been looking to move into a more full-stack role. The tech stack is exactly what I work with.",
+        "interest_level": 8,
+        "response_tone": "enthusiastic",
+        "availability": "immediate"
+      },
+      "recruiter_summary": "Matches 2/5 required skills (react, typescript); enthusiastic response, immediately available. Gaps: node.js, postgresql."
+    },
+    {
+      "rank": 4,
+      "candidate_id": "c006",
+      "name": "Vikram Iyer",
+      "current_title": "Full Stack Engineer",
+      "current_company": "Zoho",
+      "location": "Chennai",
+      "years_of_experience": 5,
+      "skills": [
+        "react",
+        "node.js",
+        "mongodb",
+        "aws",
+        "typescript",
+        "rest api",
+        "jest",
+        "sql"
+      ],
+      "notice_weeks": 4,
+      "expected_ctc_lpa": 24.0,
+      "open_to_remote": false,
+      "match_score": 89.0,
+      "interest_score": 55.2,
+      "combined_rank_score": 75.5,
+      "match_breakdown": {
+        "skills_score": 80.0,
+        "experience_score": 100.0,
+        "role_alignment_score": 100.0,
+        "location_score": 70.0,
+        "weighted_total": 89.0,
+        "matched_required_skills": [
+          "react",
+          "node.js",
+          "typescript",
+          "postgresql",
+          "aws"
+        ],
+        "missing_required_skills": [],
+        "nice_to_have_matched": []
+      },
+      "interest_breakdown": {
+        "tone_score": 35.0,
+        "interest_level_score": 50.0,
+        "notice_period_score": 80.0,
+        "availability_score": 80.0,
+        "weighted_total": 55.2
+      },
+      "outreach": {
+        "recruiter_message": "Hi Vikram! We have an exciting Senior Full Stack Engineer role. The stack includes react, node.js, typescript. Given your experience at Zoho, this could be a great fit. Would you be open to a quick chat?",
+        "candidate_reply": "Hi there. I'm somewhat open to exploring but I'd need more details about the team and what remote-friendly actually means in practice.",
+        "interest_level": 5,
+        "response_tone": "cautious",
+        "availability": "1month"
+      },
+      "recruiter_summary": "Matches 5/5 required skills (react, node.js, typescript); cautious response, available in ~1 month."
+    },
+    {
+      "rank": 5,
+      "candidate_id": "c002",
+      "name": "Arjun Mehta",
+      "current_title": "Backend Engineer",
+      "current_company": "Swiggy",
+      "location": "Hyderabad",
+      "years_of_experience": 4,
+      "skills": [
+        "python",
+        "django",
+        "fastapi",
+        "redis",
+        "kubernetes",
+        "postgresql",
+        "celery",
+        "rabbitmq"
+      ],
+      "notice_weeks": 6,
+      "expected_ctc_lpa": 22.0,
+      "open_to_remote": false,
+      "match_score": 66.1,
+      "interest_score": 45.2,
+      "combined_rank_score": 57.7,
+      "match_breakdown": {
+        "skills_score": 22.7,
+        "experience_score": 100.0,
+        "role_alignment_score": 100.0,
+        "location_score": 70.0,
+        "weighted_total": 66.1,
+        "matched_required_skills": [
+          "postgresql"
+        ],
+        "missing_required_skills": [
+          "react",
+          "node.js",
+          "typescript",
+          "aws"
+        ],
+        "nice_to_have_matched": [
+          "redis"
+        ]
+      },
+      "interest_breakdown": {
+        "tone_score": 35.0,
+        "interest_level_score": 40.0,
+        "notice_period_score": 60.0,
+        "availability_score": 60.0,
+        "weighted_total": 45.2
+      },
+      "outreach": {
+        "recruiter_message": "Hi Arjun! We have an exciting Senior Full Stack Engineer role. The stack includes react, node.js, typescript. Given your experience at Swiggy, this could be a great fit. Would you be open to a quick chat?",
+        "candidate_reply": "Thanks for the message. I'm a backend engineer primarily - not sure how strong a fit I'd be for a fullstack role requiring deep React work.",
+        "interest_level": 4,
+        "response_tone": "cautious",
+        "availability": "2month"
+      },
+      "recruiter_summary": "Matches 1/5 required skills (postgresql); cautious response, available in ~2 months. Gaps: react, node.js."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "id": "cand-101",
+      "name": "Aarav Malhotra",
+      "current_title": "Senior Backend Engineer",
+      "current_company": "PhonePe",
+      "location": "Bangalore",
+      "years_of_experience": 7,
+      "skills": ["python", "fastapi", "postgresql", "aws", "docker", "kafka"],
+      "open_to_remote": true,
+      "notice_weeks": 4,
+      "expected_ctc_lpa": 31,
+      "bio": "Backend engineer focused on payments, APIs, and distributed systems.",
+      "linkedin_url": "https://www.linkedin.com/in/example-aarav"
+    },
+    {
+      "id": "cand-102",
+      "name": "Diya Srinivasan",
+      "current_title": "Full Stack Engineer",
+      "current_company": "CRED",
+      "location": "Chennai",
+      "years_of_experience": 5,
+      "skills": ["react", "typescript", "node.js", "postgresql", "graphql", "aws"],
+      "open_to_remote": true,
+      "notice_weeks": 6,
+      "expected_ctc_lpa": 27,
+      "bio": "Full-stack product engineer with strong frontend depth and API design experience.",
+      "linkedin_url": "https://www.linkedin.com/in/example-diya"
+    }
+  ]
+}

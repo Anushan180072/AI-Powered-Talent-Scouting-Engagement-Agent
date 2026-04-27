@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Talent Scout | Intelligent Recruitment Pipeline</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/ui/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="ambient ambient-a"></div>
+    <div class="ambient ambient-b"></div>
+
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">🚀 AI-Powered Talent Intelligence</p>
+        <h1>Recruit smarter with real-time AI insights</h1>
+        <p class="hero-text">
+          Upload job descriptions and candidate resumes. Watch our AI parse, match, and simulate realistic recruiter conversations to identify your best talent automatically.
+        </p>
+        <div class="hero-points">
+          <div class="hero-point">
+            <strong>📄 Smart Resume Parsing</strong>
+            <span>Automatically extract skills, experience, and candidate profiles from PDF and TXT resumes.</span>
+          </div>
+          <div class="hero-point">
+            <strong>⚡ Live Pipeline</strong>
+            <span>Real-time event stream showing parsing, candidate matching, AI outreach, and intelligent ranking.</span>
+          </div>
+          <div class="hero-point">
+            <strong>🎯 Ranked Shortlist</strong>
+            <span>Get recruiter-ready candidate slates with fit scores, engagement likelihood, and realistic responses.</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-metrics">
+        <div class="metric-card">
+          <span class="metric-label">📊 Pipeline Status</span>
+          <strong id="hero-status">Ready</strong>
+          <span class="metric-subtle">Waiting for your job description</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">👥 Candidate Pool</span>
+          <strong id="hero-pool-count">-</strong>
+          <span class="metric-subtle">Active resumes loaded</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">⭐ Top Match</span>
+          <strong id="hero-top-candidate">-</strong>
+          <span class="metric-subtle" id="hero-top-score">Run pipeline to see results</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="panel intake-panel">
+        <div class="panel-head">
+          <div>
+            <p class="section-kicker">🔧 Configuration</p>
+            <h2>Set up your talent search</h2>
+          </div>
+          <button id="sample-btn" class="ghost-btn" type="button">📋 Load sample JD</button>
+        </div>
+
+        <form id="scout-form" class="intake-form">
+          <section class="form-card">
+            <div class="form-card-head">
+              <div>
+                <p class="section-kicker">🔑 API Access</p>
+                <h3>Connect Gemini AI</h3>
+              </div>
+            </div>
+            <label class="field">
+              <span>🔐 Gemini API Key</span>
+              <input id="api-key" name="gemini_api_key" type="password" placeholder="Enter your Gemini API key" required>
+              <small class="field-hint">Your API key is stored locally in your browser. Never shared or logged to our servers.</small>
+            </label>
+          </section>
+
+          <section class="form-card upload-panel">
+            <div class="form-card-head upload-panel-head">
+              <div>
+                <p class="section-kicker">👥 Candidate Pool</p>
+                <h3 class="tight-title">Import resumes</h3>
+                <p class="upload-copy">Upload resumes as PDF or TXT. Uploaded candidates are instantly available for intelligent matching against your job description.</p>
+              </div>
+              <span id="candidate-pool-badge" class="status-badge idle">Not loaded</span>
+            </div>
+            <label class="field">
+              <span>📁 Select resume files</span>
+              <input id="resume-files" name="resume_files" type="file" accept=".pdf,.txt,application/pdf,text/plain" multiple>
+              <small class="field-hint">Select multiple resumes at once. PDF and TXT formats supported. Candidates stay in the pool for future searches.</small>
+            </label>
+            <div id="resume-files-summary" class="selection-summary">✨ No resumes selected yet. Choose files to begin.</div>
+            <div class="form-actions">
+              <button id="upload-resumes-btn" class="secondary-btn" type="button">⬆️ Import resumes</button>
+            </div>
+          </section>
+
+          <section class="form-card">
+            <div class="form-card-head">
+              <div>
+                <p class="section-kicker">📋 Job Details</p>
+                <h3>Provide the job description</h3>
+              </div>
+            </div>
+            <label class="field">
+              <span>📄 JD PDF file (optional)</span>
+              <input id="jd-file" name="jd_file" type="file" accept="application/pdf">
+              <small class="field-hint">Upload a PDF job description for automatic parsing, or paste the text below.</small>
+            </label>
+            <div id="jd-file-summary" class="selection-summary">No PDF selected yet.</div>
+            <label class="field">
+              <span>✏️ Job description text</span>
+              <textarea id="job-description" name="job_description" rows="12" placeholder="Paste your job description here. Include role title, required skills, experience level, location, and team context..."></textarea>
+              <small class="field-hint">The more detailed your JD, the better the candidate matching.</small>
+            </label>
+          </section>
+
+          <section class="form-card">
+            <div class="form-card-head">
+              <div>
+                <p class="section-kicker">⚙️ Run Configuration</p>
+                <h3>Adjust settings</h3>
+              </div>
+            </div>
+            <div class="field-row">
+              <label class="field">
+                <span>🎯 Top N candidates for outreach</span>
+                <input id="top-n" name="top_n_for_outreach" type="number" min="1" max="12" value="5" required>
+                <small class="field-hint">How many top candidates should we simulate outreach with?</small>
+              </label>
+              <div class="field field-readonly">
+                <span>📡 Pipeline mode</span>
+                <div class="readonly-chip">✓ Live stream via SSE</div>
+              </div>
+            </div>
+
+            <div class="action-bar">
+              <div class="action-copy">
+                <strong>🚀 Ready to launch</strong>
+                <span id="form-status-note">Enter job details above and click Run to start the pipeline.</span>
+              </div>
+              <div class="form-actions">
+                <button id="submit-btn" class="primary-btn" type="submit">▶️ Run talent scout</button>
+                <button id="reset-btn" class="secondary-btn" type="button">↻ Reset workspace</button>
+              </div>
+            </div>
+          </section>
+        </form>
+      </section>
+
+      <section class="panel telemetry-panel">
+        <div class="panel-head">
+          <div>
+            <p class="section-kicker">📊 Event Stream</p>
+            <h2>Pipeline activity</h2>
+          </div>
+          <span id="run-badge" class="status-badge idle">Idle</span>
+        </div>
+
+        <div class="stage-grid">
+          <article class="stage-card" data-stage="parse">
+            <span class="stage-index">1</span>
+            <h3>📄 Parse JD</h3>
+            <p>Extract role, skills, experience, and hiring context.</p>
+          </article>
+          <article class="stage-card" data-stage="match">
+            <span class="stage-index">2</span>
+            <h3>🔍 Match pool</h3>
+            <p>Score candidates by skills, experience, and fit.</p>
+          </article>
+          <article class="stage-card" data-stage="outreach">
+            <span class="stage-index">3</span>
+            <h3>💬 Simulate outreach</h3>
+            <p>Engage top candidates and capture responses.</p>
+          </article>
+          <article class="stage-card" data-stage="rank">
+            <span class="stage-index">4</span>
+            <h3>🏆 Rank shortlist</h3>
+            <p>Blend fit and intent for final recommendations.</p>
+          </article>
+        </div>
+
+        <div class="telemetry-stats">
+          <div class="stat-block">
+            <span class="stat-label">Candidates scored</span>
+            <strong id="stat-matched">0</strong>
+          </div>
+          <div class="stat-block">
+            <span class="stat-label">Outreach completed</span>
+            <strong id="stat-outreach">0</strong>
+          </div>
+          <div class="stat-block">
+            <span class="stat-label">Final shortlist</span>
+            <strong id="stat-shortlist">0</strong>
+          </div>
+        </div>
+
+        <div class="console-head">
+          <span>📋 Live event log</span>
+          <span>Most recent first</span>
+        </div>
+        <div class="event-console" id="event-console"></div>
+      </section>
+
+      <section class="panel insights-panel">
+        <div class="panel-head">
+          <div>
+            <p class="section-kicker">💡 JD Analysis</p>
+            <h2>Parsed job intelligence</h2>
+          </div>
+        </div>
+
+        <div id="parsed-jd-empty" class="empty-state">
+          📋 Job details will appear here once your JD is processed.
+        </div>
+
+        <div id="parsed-jd" class="parsed-jd hidden">
+          <div class="parsed-summary">
+            <div>
+              <span class="summary-label">Role title</span>
+              <strong id="jd-role-title">-</strong>
+            </div>
+            <div>
+              <span class="summary-label">Role type</span>
+              <strong id="jd-role-type">-</strong>
+            </div>
+            <div>
+              <span class="summary-label">Experience band</span>
+              <strong id="jd-experience">-</strong>
+            </div>
+            <div>
+              <span class="summary-label">Location</span>
+              <strong id="jd-location">-</strong>
+            </div>
+          </div>
+
+          <div class="tag-section">
+            <h3>Required skills</h3>
+            <div id="jd-required-skills" class="tag-cloud"></div>
+          </div>
+
+          <div class="tag-section">
+            <h3>Nice to have</h3>
+            <div id="jd-nice-skills" class="tag-cloud muted"></div>
+          </div>
+
+          <div class="context-grid">
+            <article>
+              <h3>Responsibilities</h3>
+              <ul id="jd-responsibilities" class="clean-list"></ul>
+            </article>
+            <article>
+              <h3>Company context</h3>
+              <p id="jd-company-context" class="context-copy"></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel results-panel">
+        <div class="panel-head">
+          <div>
+            <p class="section-kicker">🏅 Results</p>
+            <h2>Ranked candidates</h2>
+          </div>
+        </div>
+        <div class="results-intro">
+          📊 Review fit scores, AI-assessed interest levels, availability, and skill match for each candidate.
+        </div>
+
+        <div id="results-empty" class="empty-state">
+          🚀 Run the pipeline to generate a ranked shortlist with detailed match analysis and simulated candidate responses.
+        </div>
+
+        <div id="results-grid" class="results-grid hidden"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/ui/app.js"></script>
+</body>
+</html>
